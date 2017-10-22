@@ -7,8 +7,6 @@
 
 ![Solitario Celta](https://github.com/socrtx/MIW-FEM1-Senku-Karlos/blob/master/app/src/main/screens.jpg)
 
-![Solitario Celta](./app/src/main/screens.jpg)
-
 Partiendo del proyecto Solitario Celta, se deberá continuar con el desarrollo de la aplicación implementando las siguientes opciones:
 
 * **Reiniciar partida**: al pulsar el botón "reiniciar" se mostrará un diálogo de confirmación. En caso de respuesta afirmativa se procederá a reiniciar la partida actual.
