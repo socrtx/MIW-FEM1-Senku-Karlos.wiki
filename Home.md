@@ -5,8 +5,9 @@
 * En este proyecto se trabajará sobre los aspectos relacionados con la persistencia de datos (empleando ficheros) y las preferencias del usuario.
 * Para ello se recomienda comenzar con la lectura de los documentos [Settings](https://developer.android.com/guide/topics/ui/settings.html?hl=es) y [Saving Data](https://developer.android.com/training/basics/data-storage/files.html) Files.
 
+![Solitario Celta](https://github.com/socrtx/MIW-FEM1-Senku-Karlos/blob/master/app/src/main/screens.jpg)
 
-[Solitario Celta](./app/src/main/screens.jpg)
+![Solitario Celta](./app/src/main/screens.jpg)
 
 Partiendo del proyecto Solitario Celta, se deberá continuar con el desarrollo de la aplicación implementando las siguientes opciones:
 
